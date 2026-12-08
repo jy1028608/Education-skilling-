@@ -89,13 +89,12 @@ The website includes Login and Sign Up interfaces for the student experience. Se
 
 👨‍💻 Project Team Members
 
-S.No.| Student Name| Roll Number| Student ID
-1| Jitendra Yadav| 24| 2601971
-2| Ankit Kumar| 62| 2600643
-3| Devansh Patel| 64| 2600487
-4| Shivam| 51| 2602289
-5| Ratan Kumar| 41| 2601785
-6| Akshat Kumar Rai| 14| 2601840
+Jitendra Yadav – Roll No.: 24 – ID: 2601971
+Ankit Kumar – Roll No.: 62 – ID: 2600643
+Devansh Patel – Roll No.: 64 – ID: 2600487
+Shivam – Roll No.: 51 – ID: 2602289
+Ratan Kumar – Roll No.: 41 – ID: 2601785
+Akshat Kumar Rai – Roll No.: 14 – ID
 
 👩‍🏫 Project Guide
 
